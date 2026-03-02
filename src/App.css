@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+@import "tailwindcss";  
+
+
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+body{
+  background-color: #D7EAFF;
+  overflow-x: hidden;
+}
