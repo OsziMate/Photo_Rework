@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+@import "tailwindcss";
+
+
+
+.font-krona {
+  font-family: "Krona One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@theme{
+  --color-buttonbg: rgba(116, 165, 220, 0.6);
+  --color-mainblue: rgb(24, 44, 79);
+}
