@@ -4,22 +4,23 @@ export default function HeroSection(){
     
     return(
         <div 
-            className="
-                relative
-                bg-[url(/hero_bg.jpg)] bg-no-repeat
-                h-[95vh]
+    className="
+        relative
+        bg-[url(/hero_bg_portrait.jpg)] 
+        bg-no-repeat
+        bg-cover
+        bg-center
+        h-[95vh] 
+        w-full
 
-                /* Default (desktop / landscape) */
-                bg-cover bg-[position:center_60%]
+        landscape:bg-[url(/hero_bg.jpg)]
+        sm:landscape:bg-[url(/hero_bg_wide.jpg)]
 
-                /* Tablet portrait */
-                sm:portrait:bg-[length:180%] 
-                sm:portrait:bg-[position:center_30%]
+        xl:bg-[position:10%_45%]
 
-                /* Large screens */
-                xl:bg-[length:100%] xl:bg-[position:center_60%]
-            "
-        >
+    "
+>
+
 
             
             <Navbar />
@@ -27,7 +28,7 @@ export default function HeroSection(){
             <span
                 className="
                     font-krona text-center
-                    text-transparent [-webkit-text-stroke:2px_white]
+                    text-transparent [-webkit-text-stroke:2px_white] will-change-transform
                     hidden sm:block
                     absolute left-1/2 -translate-x-1/2
                     top-[40vh]
@@ -40,10 +41,11 @@ export default function HeroSection(){
 
 
 
-            <div className="font-krona absolute bottom-10 left-1/2 -translate-x-1/2">
-                    <button className="px-8 py-3 bg-buttonbg rounded-full text-[3vh] text-white [-webkit-text-stroke:0.5px_[#182C4F]]">
+            <div className="font-krona absolute bottom-10 left-1/2 -translate-x-1/2 transition delay-100 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110">
+                    <a href="#kapcsolat" className="px-8 py-3 bg-buttonbg rounded-full text-[3vh] text-white [-webkit-text-stroke:0.5px_[#182C4F]] ">
                         Kapcsolat
-                    </button>
+                    </a>
+                    
             </div>
 
         </div>

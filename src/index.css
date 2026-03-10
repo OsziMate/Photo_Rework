@@ -12,4 +12,30 @@
 @theme{
   --color-buttonbg: rgba(116, 165, 220, 0.6);
   --color-mainblue: rgb(24, 44, 79);
+  --color-mainbg: rgb(215, 234, 255);
+  --color-textclr: rgb(14, 14, 14);
 }
+
+html, body, #root {
+  width: 100%;
+  min-width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+/* Pagination pöttyök */
+.custom-pagination .swiper-pagination-bullet {
+  background-color: rgb(24, 44, 79); /* inaktív */
+  opacity: 0.4;
+  width: 10px;
+  height: 10px;
+}
+
+.custom-pagination .swiper-pagination-bullet-active {
+  background-color: rgb(24, 44, 79); /* aktív */
+  opacity: 1;
+  width: 12px;
+  height: 12px;
+}
+

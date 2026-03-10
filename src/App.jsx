@@ -1,18 +1,23 @@
 import "./App.css";
 
 import HeroSection from "./components/HeroSection";
-
-
+import About from "./components/About";
+import ProjektekSlider from "./components/Projektek";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 
 function App() {
 
   return (
-    <>
-    <div id="mainBody">
+    <div>
+
       <HeroSection />
+      <About />
+      <ProjektekSlider />
+      <Contact />
+      <Footer />
     </div>
-    </>
   )
 }
 
