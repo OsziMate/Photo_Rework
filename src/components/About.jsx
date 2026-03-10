@@ -22,7 +22,7 @@ export default function About() {
 
         <div className="w-full mx-auto flex justify-center">
           <img
-            src="/projects/polaroid.png"
+            src="/projects/polaroid.webp"
             alt="KFST Media"
             className="w-[70%] h-auto rounded-xl shadow-lg object-cover"
           />

@@ -45,7 +45,7 @@ export default function Contact() {
         {/* IMAGE */}
         <div className="md:col-span-3 flex justify-center">
           <img
-            src="/projects/polaroid.png"
+            src="/projects/polaroid.webp"
             alt="Leírás a képről"
             className="w-[70%] md:w-full max-w-xs rounded-xl shadow-lg object-cover"
           />

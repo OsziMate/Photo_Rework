@@ -2,31 +2,31 @@
     {
         "id": 1,
         "title": "Projekt 1",
-        "picture": "/projects/polaroid.png"
+        "picture": "/projects/polaroid.webp"
     },
     {
          "id": 2,
         "title": "Projekt 2",
-        "picture": "/projects/hero_bg_portrait.jpg"
+        "picture": "/projects/hero_bg_portrait.webp"
     },
     {
          "id": 3,
         "title": "Projekt 3",
-        "picture": "/projects/_MG_2160-1.jpg"
+        "picture": "/projects/_MG_2160-1.webp"
     },
     {
          "id": 4,
         "title": "Projekt 4",
-        "picture": "/projects/polaroid.png"
+        "picture": "/projects/polaroid.webp"
     },
     {
          "id": 5,
         "title": "Projekt 5",
-        "picture": "/projects/polaroid.png"
+        "picture": "/projects/polaroid.webp"
     },
     {
          "id": 6,
         "title": "Projekt 6",
-        "picture": "/projects/polaroid.png"
+        "picture": "/projects/polaroid.webp"
     }
 ]

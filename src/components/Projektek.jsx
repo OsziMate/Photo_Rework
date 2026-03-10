@@ -11,7 +11,7 @@ export default function Projektek() {
             <div className="relative overflow-visible">
                 <div className="
                     absolute inset-y-0 -left-5 -right-5
-                    bg-[url('/banner.png')] bg-cover bg-center
+                    bg-[url('/banner.webp')] bg-cover bg-center
                 "></div>
 
                 <div className="relative z-10">

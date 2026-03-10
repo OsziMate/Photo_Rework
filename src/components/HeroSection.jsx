@@ -6,15 +6,15 @@ export default function HeroSection(){
         <div 
     className="
         relative
-        bg-[url(/hero_bg_portrait.jpg)] 
+        bg-[url(/hero_bg_portrait.webp)] 
         bg-no-repeat
         bg-cover
         bg-center
         h-[95vh] 
         w-full
 
-        landscape:bg-[url(/hero_bg.jpg)]
-        sm:landscape:bg-[url(/hero_bg_wide.jpg)]
+        landscape:bg-[url(/hero_bg.webp)]
+        sm:landscape:bg-[url(/hero_bg_wide.webp)]
 
         xl:bg-[position:10%_45%]
 
